@@ -1,0 +1,36 @@
+{
+    "webURL": "https://your-website.com",
+    "appTitle": "My App",
+    "accentColorHex": "#F27A40",
+    "showHomeTab": true,
+    "showBrowseTab": true,
+    "showSettingsTab": true,
+    "homeTitle": "Welcome",
+    "homeSubtitle": "Explore our latest content",
+    "features": [
+        {
+            "id": "1",
+            "title": "Dashboard",
+            "icon": "chart.bar.fill",
+            "url": "https://your-website.com/dashboard"
+        },
+        {
+            "id": "2",
+            "title": "Profile",
+            "icon": "person.fill",
+            "url": "https://your-website.com/profile"
+        },
+        {
+            "id": "3",
+            "title": "Messages",
+            "icon": "message.fill",
+            "url": "https://your-website.com/messages"
+        },
+        {
+            "id": "4",
+            "title": "Settings",
+            "icon": "gearshape.fill",
+            "url": "https://your-website.com/settings"
+        }
+    ]
+}
